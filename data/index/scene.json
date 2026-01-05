@@ -1,0 +1,43 @@
+{
+  "type": "scene",
+  "properties": {
+    "baseExtent": {"cx": 339585.0, "cy": 467030.0, "width": 14963.0, "height": 14963.0, "rotation": 0},
+    "origin": {"x": 339585.0, "y": 467030.0, "z": 0.0},
+    "zScale": 1.5,
+    "light": "directional",
+    "shading": true,
+    "sun": {"direction": [1, 1, 1], "intensity": 1.2, "shadow": true},
+    "sky": {"type": "sky", "color": "#87ceeb"}
+  },
+  "layers": [
+    {
+      "type": "layer",
+      "id": 1,
+      "properties": {
+        "name": "Pilih Kondisi Citra Satelit",
+        "clickable": true,
+        "visible": true,
+        "type": "dem",
+        "clipped": false,
+        "mtlNames": ["RGB 27 Okt 2025", "RGB 29 Nov 2025", "NDVI 27 Okt 2025", "NDVI 29 Nov 2025", "Hasil Selisih NDVI"],
+        "mtlIdx": 0
+      },
+      "data": [
+        {
+          "type": "block", "layer": 1, "block": 0,
+          "materials": [
+            {"type": 0, "image": {"url": "./data/index/RGB 27 OKTOBER 2025.png"}, "ds": 1, "mtlIndex": 0, "useNow": true},
+            {"type": 0, "image": {"url": "./data/index/RGB 29 NOVEMBER 2025.png"}, "ds": 1, "mtlIndex": 1, "useNow": false},
+            {"type": 0, "image": {"url": "./data/index/NDVI 27 OKTOBER 2025.png"}, "ds": 1, "mtlIndex": 2, "useNow": false},
+            {"type": 0, "image": {"url": "./data/index/NDVI 29 NOVEMBER 2025.png"}, "ds": 1, "mtlIndex": 3, "useNow": false},
+            {"type": 0, "image": {"url": "./data/index/SELISIH NDVI.png"}, "ds": 1, "mtlIndex": 4, "useNow": false}
+          ]
+        },
+        {
+          "type": "block", "layer": 1, "block": 0, "width": 14963.0, "height": 14963.0, "translate": [0.0, 0.0, 0], "zScale": 1.5,
+          "grid": {"width": 601, "height": 601, "url": "./data/index/a0.bin"}
+        }
+      ]
+    }
+  ]
+}
